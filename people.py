@@ -1,0 +1,31 @@
+# --- CLASSE PARA ACESSO DOS DADOS DE FORMA ORGANIZADA ---
+# transforma cada pessoa que respondeu à pesquisa em um objeto para análises posteriores
+
+class Participant:
+    def __init__(self, data):
+        self.Age = data.get('Age')
+        self.Gender = data.get('Gender')
+        self.Country = data.get('Country')
+        self.state = data.get('state')
+        self.self_employed = data.get('self_employed')
+        self.family_history = data.get('family_history')
+        self.treatment = data.get('treatment')
+        self.work_interfere = data.get('work_interfere')
+        self.no_employees = data.get('no_employees')
+        self.remote_work = data.get('remote_work')
+        self.tech_company = data.get('tech_company')
+        self.benefits = data.get('benefits')
+        self.care_options = data.get('care_options')
+        self.wellness_program = data.get('wellness_program')
+        self.seek_help = data.get('seek_help')
+        self.anonymity = data.get('anonymity')
+        self.leave = data.get('leave')
+        self.mental_health_consequence = data.get('mental_health_consequence')
+        self.phys_health_consequence = data.get('phys_health_consequence')
+        self.coworkers = data.get('coworkers')
+        self.supervisor = data.get('supervisor')
+        self.mental_health_interview = data.get('mental_health_interview')
+        self.phys_health_interview = data.get('phys_health_interview')
+        self.mental_vs_physical = data.get('mental_vs_physical')
+        self.obs_consequence = data.get('obs_consequence')
+        self.comments = data.get('comments')
