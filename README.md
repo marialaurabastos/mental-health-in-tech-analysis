@@ -52,3 +52,16 @@ mental-health-in-tech-analysis/
    ```bash
    git clone [https://github.com/marialaurabastos/mental-health-in-tech-analysis.git](https://github.com/marialaurabastos/mental-health-in-tech-analysis.git)
    cd mental-health-in-tech-analysis
+2. **Instale as dependências:**
+   ```bash
+   pip install -r requirements.txt
+3. **Execute a instalação:**
+   (Certifique-se de que o arquivo survey.csv separado por ; esteja na raiz do projeto)[cite: 2]
+   ```bash
+   python main.py
+
+---
+
+## Contexto Acadêmico
+Projeto desenvolvido por Maria Laura Cardoso Bastos como trabalho final da disciplina de Desenvolvimento de Sistemas Aplicados na Universidade Federal de Lavras (UFLA)[cite: 2].
+   
