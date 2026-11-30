@@ -1,8 +1,8 @@
 # Mental Health in Tech Analysis
 
-Sistema desenvolvido em Python para leitura, saneamento, filtragem e análise estatística da base de dados **Mental Health in Tech Survey (2014)**. O projeto refatora uma abordagem procedural para uma arquitetura modular em **Programação Orientada a Objetos (POO)** utilizando o padrão de projeto comportamental **Strategy**[cite: 1, 2].
+Sistema desenvolvido em Python para leitura, saneamento, filtragem e análise estatística da base de dados **Mental Health in Tech Survey (2014)**. O projeto refatora uma abordagem procedural para uma arquitetura modular em **Programação Orientada a Objetos (POO)** utilizando o padrão de projeto comportamental **Strategy**.
 
-> **Nota Ética e Metodológica:** Este sistema possui fins exclusivamente educacionais e analíticos. Todos os dados são processados de forma agregada. As métricas e classificações representam apenas percepções registradas na amostra de 2014 e não constituem diagnóstico médico ou avaliação psicológica individual[cite: 2].
+> **Nota Ética e Metodológica:** Este sistema possui fins exclusivamente educacionais e analíticos. Todos os dados são processados de forma agregada. As métricas e classificações representam apenas percepções registradas na amostra de 2014 e não constituem diagnóstico médico ou avaliação psicológica individual.
 
 ---
 
@@ -50,18 +50,18 @@ mental-health-in-tech-analysis/
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/marialaurabastos/mental-health-in-tech-analysis.git](https://github.com/marialaurabastos/mental-health-in-tech-analysis.git)
+   git clone https://github.com/marialaurabastos/mental-health-in-tech-analysis.git
    cd mental-health-in-tech-analysis
 2. **Instale as dependências:**
    ```bash
    pip install -r requirements.txt
 3. **Execute a instalação:**
-   (Certifique-se de que o arquivo survey.csv separado por ; esteja na raiz do projeto)[cite: 2]
+   (Certifique-se de que o arquivo survey.csv separado por ; esteja na raiz do projeto)
    ```bash
    python main.py
 
 ---
 
 ## Contexto Acadêmico
-Projeto desenvolvido por Maria Laura Cardoso Bastos como trabalho final da disciplina de Desenvolvimento de Sistemas Aplicados na Universidade Federal de Lavras (UFLA)[cite: 2].
+Projeto desenvolvido por Maria Laura Cardoso Bastos como trabalho final da disciplina de Desenvolvimento de Sistemas Aplicados na Universidade Federal de Lavras (UFLA).
    
