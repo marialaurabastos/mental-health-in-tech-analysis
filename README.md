@@ -41,7 +41,6 @@ mental-health-in-tech-analysis/
 ├── survey.csv                  # Base de dados original separada por ponto e vírgula
 ├── mental_health_report.txt    # Relatório consolidado gerado pela aplicação (opção F)
 ├── requirements.txt            # Dependências do projeto (pandas)
-├── .gitignore                  # Arquivos e diretórios ignorados pelo Git
 └── README.md                   # Documentação do projeto
 ```
 
